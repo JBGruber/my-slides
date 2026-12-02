@@ -1,5 +1,6 @@
 # Slides
 
+- Social Science Data Lab, MZES, University of Mannheim: [Vibe, Check. Authoring R Packages for Open Science in 2026 with usethis, devtools, and Coding Agents](https://jbgruber.github.io/my-slides/2026_MZES.html)
 - PSIR Research Colloquium: [An AI-assisted self-building protest database](https://jbgruber.github.io/my-slides/JBGruber_PSIR.html)
 - DMRC Visitor Seminar: [An AI-assisted self-building protest database](https://jbgruber.github.io/my-slides/JBGruber_DMRC.html)
 - ISSR Lunchtime Seminar: [An AI-assisted self-building protest database](https://jbgruber.github.io/my-slides/2026_ISSR.html)
